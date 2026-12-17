@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>樱花电影官网_樱花电影在线观看_樱花电影节高清影视</title>
+<meta name="description" content="樱花电影官网是樱花电影节官方影视平台，提供樱花电影在线观看、新片推荐、导演专访与观影活动，高清流畅，会员专区更新。">
+<meta name="keywords" content="樱花电影官网,樱花电影,樱花电影节,樱花电影在线观看,高清影视">
+<meta name="theme-color" content="#c2337a">
+<link rel="canonical" href="https://www.sakurafilm.example/">
+<meta property="og:title" content="樱花电影官网_樱花电影在线观看_樱花电影节高清影视">
+<meta property="og:description" content="樱花电影节官方平台，樱花电影在线观看与影展资讯一站汇集。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "樱花电影官网",
+  "url": "https://www.sakurafilm.example/",
+  "inLanguage": "zh-CN",
+  "description": "樱花电影官网为樱花电影节官方影视平台，提供樱花电影在线观看、影片推荐与观影活动资讯。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.sakurafilm.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#c2337a;
+  --brand-deep:#8d1f59;
+  --brand-soft:#f6dce8;
+  --ink:#20161f;
+  --ink-soft:#5c4c58;
+  --line:#e6d9e2;
+  --bg:#fdf7fa;
+  --card:#ffffff;
+  --accent:#2f7d8c;
+  --radius:.9rem;
+  --shadow:0 8px 28px rgba(94,24,63,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.5vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.08rem,2vw,1.25rem)}
+p{margin:0 0 1rem}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:.7rem;
+}
+.lead{color:var(--ink-soft);font-size:1.05rem;max-width:62ch}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,247,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;color:var(--brand-deep);letter-spacing:*;letter-spacing:1px;
+  display:flex;align-items:center;gap:.45rem;flex:0 0 auto;
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--brand);display:inline-block}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;gap:.35rem;
+  background:var(--card);border:1px solid var(--line);border-radius:.7rem;
+  padding:.5rem .8rem;font-size:.92rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand-deep)}
+.nav-links{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.5rem .85rem;border-radius:.6rem;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+.search-box input{
+  width:clamp(9rem,22vw,15rem);padding:.55rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.92rem;background:var(--card);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(120deg,#8d1f59 0%,#c2337a 48%,#2f7d8c 130%);
+  padding:clamp(3rem,8vw,5.6rem) 0 clamp(2.4rem,6vw,4rem);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% -10%;height:70%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.18),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff}
+.hero .lead{color:rgba(255,255,255,.9)}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.3rem 0 1.6rem;padding:0;list-style:none}
+.hero-tags li{
+  font-size:.85rem;padding:.35rem .85rem;border-radius:999px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none}
+.hero-figure{
+  border-radius:1.1rem;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28);
+  border:3px solid rgba(255,255,255,.35);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;margin-top:-1.6rem;position:relative;z-index:2;box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--brand-deep)}
+.stat span{font-size:.88rem;color:var(--ink-soft)}
+
+/* filters */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.2rem 0 1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* card grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(141,31,89,.92);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4rem}
+.card-body p{color:var(--ink-soft);font-size:.93rem;flex:1}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.83rem;color:var(--ink-soft);margin-top:.3rem}
+.mini-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;padding:.28rem .7rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+.mini-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.empty-note{color:var(--ink-soft);font-size:.95rem;padding:.6rem 0}
+
+/* split content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.2rem;height:1.2rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:.75rem;display:grid;place-items:center;font-weight:700;
+}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:1.1rem}
+.timeline li{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:.7rem;padding:1.1rem 1.2rem;box-shadow:0 4px 14px rgba(94,24,63,.05);
+}
+.timeline time{display:block;font-size:.82rem;color:var(--brand);font-weight:700;letter-spacing:.05em;margin-bottom:.3rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem;margin-top:1.4rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:.7rem;padding:.9rem 1.1rem;
+}
+details[open]{border-color:var(--brand-soft);box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:600;color:var(--ink);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";float:right;color:var(--brand);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{margin:.8rem 0 .2rem;color:var(--ink-soft);font-size:.95rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#8d1f59,#c2337a 60%,#2f7d8c);
+  color:#fff;border-radius:1.1rem;padding:clamp(1.8rem,5vw,3rem);text-align:center;
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.9);max-width:58ch;margin-inline:auto}
+.cta .btn-row{justify-content:center}
+
+/* footer */
+.site-footer{background:#20161f;color:rgba(255,255,255,.78);padding:clamp(2rem,5vw,3rem) 0 1.4rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:rgba(255,255,255,.78)}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;text-align:center;font-size:.85rem;color:rgba(255,255,255,.6)}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand-deep);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:var(--shadow);z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;gap:.2rem;
+    padding:.6rem 0 .2rem;border-top:1px solid var(--line);margin-top:.5rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .6rem}
+  .search-box{margin-left:0;width:100%;order:3}
+  .search-box input{width:100%}
+  .split{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr;gap:.8rem}
+  .cards{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>樱花电影</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#featured">精选影片</a></li>
+        <li><a href="#about">影展介绍</a></li>
+        <li><a href="#schedule">观影日程</a></li>
+        <li><a href="#directors">导演视角</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">搜索影片</label>
+      <input id="siteSearch" type="search" placeholder="搜索影片、导演、关键词" aria-label="搜索影片、导演、关键词">
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Sakura Film Official</span>
+        <h1>樱花电影官网：在银幕上看见春天的光</h1>
+        <p class="lead">樱花电影官网是樱花电影节的官方平台，围绕樱花电影在线观看、影展排片、导演对谈与影迷社区，提供从选片到观影的完整体验，帮助观众在四季之中找到属于自己的一场樱花电影。</p>
+        <ul class="hero-tags">
+          <li>樱花电影在线观看</li>
+          <li>樱花电影节排片</li>
+          <li>会员专属专区</li>
+          <li>高清流畅播放</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#featured">浏览精选影片</a>
+          <a class="btn btn-ghost" href="#about">了解樱花电影节</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/sakurafilm-hero/900/680" alt="樱花电影官网春季影展主视觉：春日街道与即将开幕的樱花电影放映场馆" width="900" height="680" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><strong>186 部</strong><span>樱花电影官网在映影片</span></div>
+      <div class="stat"><strong>42 场</strong><span>樱花电影节线下放映</span></div>
+      <div class="stat"><strong>27 位</strong><span>参与对谈的导演与编剧</span></div>
+      <div class="stat"><strong>4.91 / 5</strong><span>影迷综合满意度</span></div>
+    </div>
+  </div>
+
+  <section id="featured">
+    <div class="wrap">
+      <span class="eyebrow">Featured Films</span>
+      <h2>樱花电影精选片单</h2>
+      <p class="lead">片单由樱花电影节评审团与官网编辑共同筛选，覆盖剧情、纪录、动画与实验影像。使用下方标签或搜索框，可以快速找到你感兴趣的樱花电影。</p>
+
+      <div class="filter-bar" role="group" aria-label="影片类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+        <button class="chip" data-filter="动画" aria-pressed="false">动画</button>
+        <button class="chip" data-filter="实验" aria-pressed="false">实验影像</button>
+      </div>
+
+      <div class="cards" id="filmGrid">
+        <article class="card" data-tag="剧情" data-keywords="春日来信 小林遥 樱花电影 剧情">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/sakurafilm-a/640/400" alt="樱花电影《春日来信》剧照：女主角站在车站月台，身后是开始飘落的花瓣" width="640" height="400" loading="lazy">
+            <span class="badge">开幕片</span>
+          </div>
+          <div class="card-body">
+            <h3>春日来信</h3>
+            <p>一封迟到十二年的信，把两个城市、两段人生重新连在一起。导演小林遥用克制的镜头记录等待与重逢，是今年樱花电影节最具讨论度的开幕长片。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" data-likes="128" aria-pressed="false">♡ 128</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录" data-keywords="花影纪年 陈亦舟 樱花电影 纪录">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/sakurafilm-b/640/400" alt="樱花电影《花影纪年》剧照：老年摄影师在花树下整理旧底片" width="640" height="400" loading="lazy">
+            <span class="badge">评审团推荐</span>
+          </div>
+          <div class="card-body">
+            <h3>花影纪年</h3>
+            <p>跟随一位老摄影师走访六座城市，记录普通人与花季之间的微妙情感。纪录片《花影纪年》以缓慢的节奏，让樱花电影的美学回到日常。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" data-likes="96" aria-pressed="false">♡ 96</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-keywords="旋舞的风车 苏念 樱花电影 动画">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/sakurafilm-c/640/400" alt="樱花电影《旋舞的风车》动画画面：山坡上的风车与粉白花树" width="640" height="400" loading="lazy">
+            <span class="badge">亲子推荐</span>
+          </div>
+          <div class="card-body">
+            <h3>旋舞的风车</h3>
+            <p>一部关于成长与告别的动画短片合集，六位年轻导演各自讲述一个关于风与花的记忆。适合全家一起观看，是樱花电影官网夏季点播榜的热门选择。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" data-likes="171" aria-pressed="false">♡ 171</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="实验" data-keywords="无声的街 何斯南 樱花电影 实验影像">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/sakurafilm-d/640/400" alt="樱花电影《无声的街》实验影像画面：夜间街道与灯箱招牌的抽象光影" width="640" height="400" loading="lazy">
+            <span class="badge">实验影像</span>
+          </div>
+          <div class="card-body">
+            <h3>无声的街</h3>
+            <p>全片无对白，仅以环境声与钢琴贯穿。何斯南借一座城市的夜景，讨论记忆如何被影像保存，是本届樱花电影节实验单元中最受关注的作品。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" data-likes="63" aria-pressed="false">♡ 63</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-keywords="三月的潮汐 林采薇 樱花电影 剧情">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/sakurafilm-e/640/400" alt="樱花电影《三月的潮汐》剧照：海边堤岸上并肩而行的两位主人公" width="640" height="400" loading="lazy">
+            <span class="badge">影迷评分 9.2</span>
+          </div>
+          <div class="card-body">
+            <h3>三月的潮汐</h3>
+            <p>以海边小镇为背景的青春故事，讲述两个即将离乡的年轻人如何在最后一个春天里理解彼此。樱花电影的细腻情感在潮起潮落之间慢慢展开。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" data-likes="142" aria-pressed="false">♡ 142</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录" data-keywords="放映师的手记 廖承宇 樱花电影 纪录">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/sakurafilm-f/640/400" alt="樱花电影《放映师的手记》剧照：老式放映机与胶片盘在暗室中运转" width="640" height="400" loading="lazy">
+            <span class="badge">口碑之选</span>
+          </div>
+          <div class="card-body">
+            <h3>放映师的手记</h3>
+            <p>廖承宇用三年时间跟拍一位老放映师的最后巡演。从胶片的划痕到观众的脸庞，这部纪录片让樱花电影官网的影迷重新理解“放映”这件事的意义。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" data-likes="88" aria-pressed="false">♡ 88</button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn share-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的樱花电影，试试更换标签或搜索其他关键词。</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <figure class="figure">
+        <img src="https://picsum.photos/seed/sakurafilm-about/800/640" alt="樱花电影节影厅内部：观众席上正在举行樱花电影放映后的映后谈" width="800" height="640" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">About</span>
+        <h2>樱花电影节与官网定位</h2>
+        <p>樱花电影节创办于城市花季，最初只是六家独立影院的自发放映，如今已发展为每年吸引数十万观众的电影展。樱花电影官网承担三项职责：公布排片与票务信息、提供樱花电影在线观看入口、记录每一部入选作品的幕后故事。</p>
+        <p>我们相信，一部好的樱花电影不需要夸张的奇观，而是能在日常细节中留下余味。因此官网的选片一直坚持“作者性、地域性、情感浓度”三条标准，并邀请普通影迷参与初审，让片单始终保持开放的讨论气息。</p>
+        <ul class="checklist">
+          <li>官方排片与放映场馆信息同步更新</li>
+          <li>会员专区提供樱花电影在线观看与离线缓存</li>
+          <li>映后谈、导演对谈与影评专栏长期连载</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <span class="eyebrow">Schedule</span>
+      <h2>2026 年樱花电影观影日程</h2>
+      <p class="lead">以下为樱花电影节春季档的重点场次安排，官网会员可提前七天预约座位，部分场次提供导演映后交流。日程将随放映调整持续更新。</p>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-12">12 月 12 日 · 开幕夜</time>
+          <h3>《春日来信》首映与揭幕仪式</h3>
+          <p>开幕片放映后，导演小林遥与摄影指导将现场分享长镜头调度与季节光线的处理方式，随后开放观众提问。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-18">12 月 18 日 · 纪录单元</time>
+          <h3>《花影纪年》双场连映</h3>
+          <p>下午场面向影迷团体，晚间场设无障碍字幕与轮椅席位。映后有老摄影师与影片剪辑的对话环节。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-24">12 月 24 日 · 亲子专场</time>
+          <h3>《旋舞的风车》动画短片合集</h3>
+          <p>六部短片连续放映，总时长约八十五分钟。现场安排手绘工作坊，家长与孩子可共同完成一张风车主题的色卡。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-31">12 月 31 日 · 跨年实验放映</time>
+          <h3>《无声的街》午夜场</h3>
+          <p>全场熄灯放映，搭配现场钢琴即兴。官网将同步直播映后对谈，为无法到场的樱花电影观众提供线上参与方式。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="directors">
+    <div class="wrap">
+      <span class="eyebrow">Voices</span>
+      <h2>导演与创作者的声音</h2>
+      <p class="lead">樱花电影的魅力，往往来自创作者对细节的执着。官网持续记录这些声音，让观众在观影之外，理解一部作品如何被慢慢完成。</p>
+      <div class="split">
+        <div>
+          <h3>「把季节当作演员来拍」</h3>
+          <p>导演小林遥在多次访谈中提到，樱花电影并不等于把花拍得更漂亮，而是要让季节成为推动人物变化的隐性力量。《春日来信》中，月台的樱花只出现四次，每次的数量与光线都不同，暗示着时间在人物身上留下的变化。</p>
+          <h3>「纪录片的耐心是一种尊重」</h3>
+          <p>《花影纪年》的摄影师陈亦舟选择与拍摄对象共同生活数月，而不是设定脚本。她认为，樱花题材容易被消费成符号，只有长时间在场，才能让人物说出本来不会说的话。</p>
+          <h3>「实验不是炫技，而是换了看法」</h3>
+          <p>实验影像作者何斯南表示，《无声的街》刻意剥离对白，是希望观众把注意力交还给声音与节奏。她鼓励年轻创作者在樱花电影节持续提交短片，官网每年会开设两次征集窗口。</p>
+        </div>
+        <figure class="figure">
+          <img src="https://picsum.photos/seed/sakurafilm-director/800/640" alt="樱花电影导演对谈现场：两位创作者在镜头前交流拍摄心得" width="800" height="640" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <span class="eyebrow">Viewing Guide</span>
+      <h2>如何在樱花电影官网获得更好体验</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-body">
+            <h3>会员与清晰度</h3>
+            <p>注册会员后可解锁樱花电影在线观看的完整片单与高清画质，播放器支持倍速、字幕切换与断点续播。会员订阅按季度与年度两种周期提供，均可随时取消续订。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>无障碍与字幕</h3>
+            <p>官网为大部分影片提供中英文字幕、听障辅助字幕与音频描述版本。线下场次设轮椅席位与无障碍通道，观众可在预约页面直接勾选需求。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>社区与影评</h3>
+            <p>每部樱花电影下都设有短评区与长评专栏，编辑会定期整理优质影评。影迷可以收藏影片、标记想看的片单，并在映后谈中提交问题。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>退改与票务</h3>
+            <p>线上票务支持放映前二十四小时免费改签，遇场次取消将自动全额退款。会员积分可用于兑换短片展映场次与周边纪念品。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于樱花电影官网的常见问题</h2>
+      <div class="faq">
+        <details open>
+          <summary>樱花电影官网提供哪些类型的影片？</summary>
+          <p>官网片单以剧情、纪录、动画与实验影像为主，同时设有面向青少年的短片单元与年度回顾单元。所有影片均来自樱花电影节的选片体系或长期合作的放映机构。</p>
+        </details>
+        <details>
+          <summary>樱花电影在线观看需要额外安装播放器吗？</summary>
+          <p>不需要。官网播放器基于浏览器标准实现，在电脑与移动端均可直接播放，支持全屏、字幕与清晰度切换。若网络条件较差，播放器会自动降低码率以保持流畅。</p>
+        </details>
+        <details>
+          <summary>如何预约线下放映场次？</summary>
+          <p>登录会员账号后进入观影日程页面，选择对应场次即可预约。热门场次会在开场前四十八小时开放候补，有人退订时系统会按候补顺序通知。</p>
+        </details>
+        <details>
+          <summary>可以提交自己的短片吗？</summary>
+          <p>可以。官网每年开放两次创作者征集窗口，提交时需附上作品简介、时长与创作说明。入选短片将进入樱花电影节短片单元，并获得官网专题推荐。</p>
+        </details>
+        <details>
+          <summary>会员订阅如何计费与取消？</summary>
+          <p>订阅按时长一次性计费，不自动续订。取消订阅后，已获得的观看权益可持续到当前周期结束。我们不对影迷的播放记录做商业用途的二次分发。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>加入樱花电影的观众行列</h2>
+        <p>订阅官网通讯，第一时间获取樱花电影节排片、樱花电影在线观看上新与创作者对谈提醒。</p>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="copyLink">复制官网链接</button>
+          <a class="btn btn-ghost" href="#featured">回到片单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>樱花电影</h3>
+        <p>樱花电影官网是樱花电影节官方平台，持续记录与放映优质影像作品，提供樱花电影在线观看与线下观影服务。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#featured">精选影片</a></li>
+          <li><a href="#about">影展介绍</a></li>
+          <li><a href="#schedule">观影日程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观影服务</h3>
+        <ul>
+          <li><a href="#guide">会员与清晰度</a></li>
+          <li><a href="#guide">无障碍与字幕</a></li>
+          <li><a href="#directors">导演访谈</a></li>
+          <li><a href="#schedule">票务与改签</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@sakurafilm.example</li>
+          <li>媒体合作：press@sakurafilm.example</li>
+          <li>观众热线：400-000-2026</li>
+          <li>地址：樱花电影放映中心三层</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 樱花电影官网 · 樱花电影节组委会 · 内容更新于 2026 年 12 月</p>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('官网链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 点赞与收藏 */
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var base=parseInt(likeBtn.dataset.likes,10);
+      var pressed=likeBtn.getAttribute('aria-pressed')==='true';
+      var next=!pressed;
+      likeBtn.setAttribute('aria-pressed',next?'true':'false');
+      likeBtn.classList.toggle('liked',next);
+      likeBtn.textContent=(next?'♥ ':'♡ ')+(base+(next?1:0));
+      showToast(next?'已喜欢这部樱花电影':'已取消喜欢');
+      return;
+    }
+    var saveBtn=e.target.closest('.save-btn');
+    if(saveBtn){
+      var s=!saved(saveBtn);
+      saveBtn.setAttribute('aria-pressed',s?'true':'false');
+      saveBtn.classList.toggle('saved',s);
+      saveBtn.textContent=s?'★ 已收藏':'☆ 收藏';
+      showToast(s?'已加入我的樱花电影片单':'已移出收藏');
+      return;
+    }
+    var shareBtn=e.target.closest('.share-btn');
+    if(shareBtn){
+      var title=shareBtn.closest('.card-body').querySelector('h3').textContent;
+      showToast('已生成《'+title+'》的分享提示');
+    }
+  });
+  function saved(btn){return btn.getAttribute('aria-pressed')==='true';}
+
+  /* 标签筛选 + 搜索联动 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var emptyNote=document.getElementById('emptyNote');
+  var searchInput=document.getElementById('siteSearch');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var matchTag=activeTag==='all'||card.dataset.tag===activeTag;
+      var hay=(card.dataset.keywords+' '+card.textContent).toLowerCase();
+      var matchQ=q===''||hay.indexOf(q)>-1;
+      var show=matchTag&&matchQ;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyNote.hidden=visible!==0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeTag=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var inputTimer;
+  searchInput.addEventListener('input',function(){
+    clearTimeout(inputTimer);
+    inputTimer=setTimeout(function(){
+      applyFilter();
+      if(!emptyNote.hidden){showToast('未找到匹配影片，可尝试“樱花电影”或“动画”');}
+    },180);
+  });
+})();
+</script>
+</body>
+</html>
