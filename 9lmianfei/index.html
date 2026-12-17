@@ -1,0 +1,986 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9l免费官网_9l免费官网入口_9l免费官网下载</title>
+<meta name="description" content="9l免费官网是9l免费官网入口与9l免费官网下载的综合信息页，提供9l免费官网注册、登录、游戏大厅、安全说明与常见问题解答。">
+<meta name="keywords" content="9l免费官网,9l免费官网入口,9l免费官网下载,9l免费官网注册,9l免费官网登录">
+<meta name="author" content="9l免费官网">
+<meta property="og:title" content="9l免费官网_9l免费官网入口_9l免费官网下载">
+<meta property="og:description" content="9l免费官网入口、注册登录、游戏大厅与安全说明一站式了解。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5bd0;
+  --brand-dark:#0a3f96;
+  --brand-light:#e8f0fe;
+  --accent:#00a878;
+  --accent-soft:#e6f7f2;
+  --ink:#12203a;
+  --ink-2:#3b4a66;
+  --muted:#6b7a93;
+  --line:#dbe4f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,60,130,.10);
+  --shadow-lg:0 18px 46px rgba(10,50,120,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+h3{font-size:clamp(1.1rem,2vw,1.35rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部信息条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand),#1a7ee0);
+  color:#eaf2ff;
+  font-size:.85rem;
+  padding:.5rem 0;
+}
+.topbar .container{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between;align-items:center}
+.topbar strong{color:#fff}
+
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.25rem;color:var(--brand-dark);
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(15,91,208,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .8rem;font-size:1.1rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;align-items:center;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-weight:600;font-size:.95rem;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(0,168,120,.16),transparent 60%),
+    radial-gradient(700px 380px at 5% 10%,rgba(15,91,208,.14),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(2.2rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);
+  letter-spacing:.5px;
+  color:var(--brand-dark);
+}
+.hero h1 span{color:var(--accent)}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:56ch}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.4rem}
+.badge{
+  background:var(--card);border:1px solid var(--line);color:var(--brand-dark);
+  padding:.28rem .75rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  box-shadow:0 3px 12px rgba(15,60,130,.06);
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.75rem 1.5rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#1a7ee0);color:#fff;box-shadow:0 10px 24px rgba(15,91,208,.32)}
+.btn-primary:hover{box-shadow:0 14px 30px rgba(15,91,208,.42)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light)}
+.hero-stat{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:.5rem}
+.hero-stat .num{font-size:1.35rem;font-weight:800;color:var(--brand-dark);display:block;line-height:1.2}
+.hero-stat .lab{font-size:.82rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.7)}
+.hero-float{
+  position:absolute;left:-8px;bottom:-18px;background:#fff;border-radius:14px;
+  padding:.7rem .9rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  font-size:.82rem;color:var(--ink-2);max-width:220px;
+}
+.hero-float b{color:var(--brand-dark)}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:760px;margin:0 auto clamp(1.5rem,3vw,2.4rem);text-align:center}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#046b4e;
+  padding:.22rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;margin-bottom:.7rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 18px rgba(15,60,130,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d8f2}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+
+/* 特色 */
+.feature-icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.25rem;margin-bottom:.8rem;
+}
+.feature h3{color:var(--brand-dark);margin-bottom:.4rem}
+.feature p{color:var(--ink-2);font-size:.95rem;margin:0}
+
+/* 搜索筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:center;
+  margin-bottom:1.6rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 260px;max-width:360px;padding:.7rem 1rem;border:1px solid var(--line);
+  border-radius:12px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,91,208,.15)}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.86rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.entry-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.entry-card img{height:150px;object-fit:cover;width:100%}
+.entry-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.entry-body h3{font-size:1.02rem;margin:0;color:var(--brand-dark)}
+.entry-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.entry-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);margin-top:.4rem}
+.tag{background:var(--accent-soft);color:#046b4e;padding:.12rem .55rem;border-radius:6px;font-weight:600}
+.empty-tip{text-align:center;color:var(--muted);padding:1.5rem;display:none}
+
+/* 时间线 / 步骤 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-weight:800;display:grid;place-items:center;margin-bottom:.7rem;font-size:.95rem;
+}
+.step h3{font-size:1rem;color:var(--brand-dark);margin-bottom:.35rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* 文章 / 资讯 */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;display:grid;grid-template-columns:110px 1fr;gap:1.1rem;align-items:center;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.news-item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.news-item img{width:110px;height:82px;object-fit:cover;border-radius:10px}
+.news-item h3{margin:0 0 .3rem;font-size:1.05rem;color:var(--brand-dark)}
+.news-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.news-date{font-size:.78rem;color:var(--muted);display:block;margin-top:.4rem}
+
+/* 数据面板 */
+.stats-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#1a7ee0);
+  color:#e9f1ff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.stats-band .val{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:800;color:#fff}
+.stats-band .key{font-size:.86rem;opacity:.85}
+.stats-band .item{border-right:1px solid rgba(255,255,255,.18)}
+.stats-band .item:last-child{border-right:none}
+
+/* 评论 / 互动 */
+.interact-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.42rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.86rem;font-weight:600;
+  cursor:pointer;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.mini-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#046b4e}
+.comment-box{margin-top:1.2rem;border-top:1px dashed var(--line);padding-top:1rem;display:none}
+.comment-box.open{display:block}
+.comment-item{background:var(--bg);border-radius:12px;padding:.75rem .9rem;margin-bottom:.6rem;font-size:.9rem;color:var(--ink-2)}
+.comment-item b{color:var(--brand-dark)}
+.comment-input{display:flex;gap:.6rem;flex-wrap:wrap}
+.comment-input input{flex:1 1 200px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.9rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .sign{transition:transform .22s ease;color:var(--accent);font-size:1.2rem}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+
+/* 侧栏 */
+.two-col{display:grid;grid-template-columns:1.6fr 1fr;gap:1.3rem;align-items:start}
+.aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.aside-card h3{font-size:1.05rem;color:var(--brand-dark)}
+.aside-list{list-style:none;padding:0;margin:0;display:grid;gap:.65rem}
+.aside-list li{font-size:.9rem;color:var(--ink-2);padding-left:1rem;position:relative}
+.aside-list li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+
+/* 页脚 */
+.site-footer{background:#0d1b34;color:#b8c8e0;padding:clamp(2rem,4vw,3rem) 0 1.2rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem;margin-bottom:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#b8c8e0}
+.site-footer a:hover{color:#fff}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;text-align:center;font-size:.82rem;color:#8ea3c0}
+
+/* Toast + Modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+  box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(8,20,40,.55);display:grid;place-items:center;
+  padding:1rem;opacity:0;pointer-events:none;transition:.25s;z-index:150;
+}
+.modal-backdrop.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:18px;max-width:420px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-lg);transform:translateY(12px);transition:.25s;
+}
+.modal-backdrop.show .modal{transform:translateY(0)}
+.modal h3{margin-top:0;color:var(--brand-dark)}
+.modal-close{
+  margin-top:1rem;width:100%;padding:.68rem;border-radius:11px;border:none;
+  background:var(--brand);color:#fff;font-weight:700;cursor:pointer;
+}
+.back-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;border:none;
+  font-size:1.15rem;cursor:pointer;box-shadow:0 10px 24px rgba(15,91,208,.35);
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .stats-band{grid-template-columns:repeat(2,1fr)}
+  .stats-band .item{border-right:none}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{width:100%;height:150px}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-float{position:static;margin-top:1rem;max-width:none}
+}
+@media (max-width:480px){
+  .grid-4,.steps,.stats-band{grid-template-columns:1fr}
+  .hero-stat{gap:1rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"9l免费官网",
+  "alternateName":["9l免费官网入口","9l免费官网下载"],
+  "url":"https://www.example-9l.com/",
+  "description":"9l免费官网是9l免费官网入口与9l免费官网下载的综合信息页，提供注册、登录、游戏大厅、安全说明与常见问题解答。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"9l免费官网","url":"https://www.example-9l.com/"},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example-9l.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"9l免费官网入口怎么找？","acceptedAnswer":{"@type":"Answer","text":"建议通过9l免费官网首页导航进入官方入口，避免收藏来源不明的第三方链接。"}},
+    {"@type":"Question","name":"9l免费官网下载需要注意什么？","acceptedAnswer":{"@type":"Answer","text":"下载前确认地址为官方域名，安装包需校验签名，安装后核对版本号与更新说明。"}},
+    {"@type":"Question","name":"9l免费官网注册是否收费？","acceptedAnswer":{"@type":"Answer","text":"9l免费官网注册流程不收取任何注册费用，请勿向任何个人账户转账。"}},
+    {"@type":"Question","name":"9l免费官网登录失败怎么办？","acceptedAnswer":{"@type":"Answer","text":"先检查账号密码是否输入错误，再确认网络与客户端版本，必要时通过官网找回入口处理。"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>📅 更新时间：<strong>2026年12月3日</strong> ｜ 内容持续维护</span>
+    <span>🔒 官方提示：认准 <strong>9l免费官网</strong> 域名，谨防仿冒页面</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="9l免费官网首页">
+      <span class="logo-mark">9L</span>
+      <span>9l免费官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">官网概览</a></li>
+        <li><a href="#features">核心优势</a></li>
+        <li><a href="#hall">大厅入口</a></li>
+        <li><a href="#steps">注册下载</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">9l免费官网：一站式了解<span>入口、注册与下载</span></h1>
+        <p class="hero-lead">9l免费官网是面向中文用户的官方品牌门户，聚合了9l免费官网入口指引、账号注册登录说明、客户端下载要点以及安全使用建议。无论你是首次接触还是长期使用，都可以在这里快速找到清晰、可信的官方信息。</p>
+        <div class="badge-row">
+          <span class="badge">官方入口指引</span>
+          <span class="badge">注册零手续费</span>
+          <span class="badge">多端下载说明</span>
+          <span class="badge">安全合规提示</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#hall">查看大厅入口</a>
+          <a class="btn btn-ghost" href="#steps">注册与下载步骤</a>
+        </div>
+        <div class="hero-stat">
+          <div><span class="num">8</span><span class="lab">大内容板块持续更新</span></div>
+          <div><span class="num">24h</span><span class="lab">官网信息维护响应</span></div>
+          <div><span class="num">4端</span><span class="lab">网页、移动端全覆盖</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80" alt="9l免费官网数字服务主题视觉图，展示科技感界面与数据光效" loading="eager" width="1000" height="640">
+        <div class="hero-float">
+          <b>9l免费官网</b> 官方提示：所有功能都从官网首页导航进入，避免误入非官方镜像页面。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 官网概览 -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">官网概览</span>
+        <h2 id="introTitle">9l免费官网是什么：一个清晰、可信的官方信息枢纽</h2>
+        <p>把入口、注册、下载、安全与答疑放到同一页面，帮助用户一次性获取可信信息。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card feature">
+          <div class="feature-icon" aria-hidden="true">🧭</div>
+          <h3>官方入口导航</h3>
+          <p>9l免费官网首页把最常用的入口集中呈现，导航结构简单直接，用户可按需进入对应功能区域，减少反复搜索与误点风险。</p>
+        </article>
+        <article class="card feature">
+          <div class="feature-icon" aria-hidden="true">🛡️</div>
+          <h3>安全使用说明</h3>
+          <p>围绕账号保护、设备安全与常见风险提示，9l免费官网提供易懂的操作建议，帮助用户在使用过程中避免不必要的损失。</p>
+        </article>
+        <article class="card feature">
+          <div class="feature-icon" aria-hidden="true">📱</div>
+          <h3>多端下载指引</h3>
+          <p>从移动端到桌面端，9l免费官网下载板块整理了各端安装要点与版本核对方式，方便用户选择合适的客户端体验。</p>
+        </article>
+        <article class="card feature">
+          <div class="feature-icon" aria-hidden="true">🎯</div>
+          <h3>内容持续更新</h3>
+          <p>信息更新保持规律节奏，9l免费官网会根据用户反馈与实际使用情况，补充最新说明与答疑内容，保持页面信息有效。</p>
+        </article>
+        <article class="card feature">
+          <div class="feature-icon" aria-hidden="true">🤝</div>
+          <h3>服务体验导向</h3>
+          <p>页面结构以用户查找信息的路径为中心，标题层级清楚、指引明确，让访问9l免费官网的用户更高效地完成操作。</p>
+        </article>
+        <article class="card feature">
+          <div class="feature-icon" aria-hidden="true">📈</div>
+          <h3>数据与反馈并行</h3>
+          <p>通过点赞、评论、收藏等页面交互收集真实反馈，9l免费官网据此优化内容排序，让高频问题更快被看到。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心优势 -->
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">核心优势</span>
+        <h2 id="featuresTitle">选择9l免费官网的四个理由</h2>
+        <p>结构清晰、指引及时、说明可靠、反馈顺畅，是我们持续打磨的方向。</p>
+      </div>
+      <div class="grid-4">
+        <article class="card">
+          <h3>入口集中</h3>
+          <p>所有高频功能与说明集中展示，9l免费官网入口相关信息在首页即可完成定位，无需跨站跳转。</p>
+        </article>
+        <article class="card">
+          <h3>指引分步</h3>
+          <p>从注册到下载，每个环节都拆解为可执行步骤，新用户按顺序操作即可，降低理解成本。</p>
+        </article>
+        <article class="card">
+          <h3>说明透明</h3>
+          <p>页面不用模糊措辞堆砌卖点，涉及流程、费用与注意事项的内容均给出明确描述。</p>
+        </article>
+        <article class="card">
+          <h3>反馈直达</h3>
+          <p>用户在9l免费官网遇到疑问时，可通过常见问题、评论与反馈入口快速提出并获得回应。</p>
+        </article>
+      </div>
+      <div class="stats-band" style="margin-top:1.6rem" aria-label="9l免费官网数据概览">
+        <div class="item"><div class="val">100%</div><div class="key">信息板块人工审核</div></div>
+        <div class="item"><div class="val">6类</div><div class="key">客户端安装环境说明</div></div>
+        <div class="item"><div class="val">30+</div><div class="key">常见问题覆盖场景</div></div>
+        <div class="item"><div class="val">0元</div><div class="key">官网注册费用</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 大厅入口筛选 -->
+  <section id="hall" aria-labelledby="hallTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">大厅入口</span>
+        <h2 id="hallTitle">9l免费官网入口分类导航</h2>
+        <p>按类别或关键词筛选，快速找到对应的功能入口与说明页面。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="entrySearch" placeholder="输入关键词，例如：注册、下载、登录" aria-label="搜索大厅入口">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="account" type="button">账号类</button>
+        <button class="chip" data-cat="download" type="button">下载类</button>
+        <button class="chip" data-cat="support" type="button">服务类</button>
+        <button class="chip" data-cat="safety" type="button">安全类</button>
+      </div>
+
+      <div class="grid-3" id="entryGrid">
+        <article class="card entry-card" data-cat="account">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=80" alt="9l免费官网账号注册页面示意，用户在移动设备上完成信息填写" loading="lazy" width="600" height="400">
+          <div class="entry-body">
+            <h3>官网注册入口</h3>
+            <p>注册流程包含基础信息填写与验证步骤，页面给出逐项提示，避免因格式错误反复修改。</p>
+            <div class="entry-meta"><span class="tag">账号类</span><span>约2分钟</span></div>
+          </div>
+        </article>
+        <article class="card entry-card" data-cat="account">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=600&q=80" alt="9l免费官网登录验证示意，展示账号密码与安全校验界面" loading="lazy" width="600" height="400">
+          <div class="entry-body">
+            <h3>登录与找回</h3>
+            <p>登录环节提供密码校验与安全提醒，遇到异常可通过找回入口按提示完成身份确认。</p>
+            <div class="entry-meta"><span class="tag">账号类</span><span>自助处理</span></div>
+          </div>
+        </article>
+        <article class="card entry-card" data-cat="download">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=600&q=80" alt="9l免费官网移动端下载示意，手机屏幕展示客户端安装进度" loading="lazy" width="600" height="400">
+          <div class="entry-body">
+            <h3>移动端下载</h3>
+            <p>移动端提供安装包获取与版本说明，下载后需核对发布者信息与文件大小。</p>
+            <div class="entry-meta"><span class="tag">下载类</span><span>多系统支持</span></div>
+          </div>
+        </article>
+        <article class="card entry-card" data-cat="download">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="9l免费官网桌面端下载示意，电脑屏幕显示软件安装界面" loading="lazy" width="600" height="400">
+          <div class="entry-body">
+            <h3>桌面端下载</h3>
+            <p>桌面端安装前建议关闭无关程序，安装完成后可在设置中查看当前版本与更新记录。</p>
+            <div class="entry-meta"><span class="tag">下载类</span><span>自动更新</span></div>
+          </div>
+        </article>
+        <article class="card entry-card" data-cat="support">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=80" alt="9l免费官网服务支持示意，团队在电脑前处理用户咨询" loading="lazy" width="600" height="400">
+          <div class="entry-body">
+            <h3>在线咨询入口</h3>
+            <p>服务支持板块整理高频问题的处理路径，用户可按提示自助排查并提交反馈。</p>
+            <div class="entry-meta"><span class="tag">服务类</span><span>快速响应</span></div>
+          </div>
+        </article>
+        <article class="card entry-card" data-cat="safety">
+          <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=600&q=80" alt="9l免费官网安全提示示意，锁具与数据保护图形" loading="lazy" width="600" height="400">
+          <div class="entry-body">
+            <h3>安全防护指引</h3>
+            <p>包含密码强度建议、设备环境检查与风险行为提醒，帮助用户建立基础防护意识。</p>
+            <div class="entry-meta"><span class="tag">安全类</span><span>持续更新</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">未找到匹配的入口，请尝试更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <!-- 注册下载步骤 -->
+  <section id="steps" aria-labelledby="stepsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">注册与下载</span>
+        <h2 id="stepsTitle">从访问到上手：四步完成9l免费官网基础操作</h2>
+        <p>按顺序操作即可完成注册与下载，每一步都附带核对要点。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>访问官网</h3>
+          <p>在浏览器输入9l免费官网域名，确认页面地址与证书信息无误后再继续操作。</p>
+        </div>
+        <div class="step">
+          <h3>填写注册</h3>
+          <p>按表单提示填写基础信息，密码建议使用字母与数字组合，避免与其他站点重复。</p>
+        </div>
+        <div class="step">
+          <h3>选择下载</h3>
+          <p>根据设备类型选择对应安装包，下载完成后核对文件名称与版本说明。</p>
+        </div>
+        <div class="step">
+          <h3>登录使用</h3>
+          <p>安装完成后使用已注册账号登录，如遇异常可参考常见问题板块自助排查。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯动态 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container two-col">
+      <div>
+        <span class="eyebrow">资讯动态</span>
+        <h2 id="newsTitle">9l免费官网近期更新与使用解析</h2>
+
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=400&q=80" alt="9l免费官网入口优化更新示意，展示数据分析界面" loading="lazy" width="400" height="280">
+            <div>
+              <h3>9l免费官网入口导航结构优化完成</h3>
+              <p>本次调整重新梳理了首页导航层级，将注册、下载、安全三类高频入口前置，缩短用户查找路径。页面同时补充了移动端折叠菜单的可用性说明，确保小屏设备下的操作同样顺畅。</p>
+              <span class="news-date">2026年12月1日</span>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=400&q=80" alt="9l免费官网下载说明更新示意，用户在电脑前查阅资料" loading="lazy" width="400" height="280">
+            <div>
+              <h3>桌面端与移动端下载说明同步更新</h3>
+              <p>围绕安装环境、文件核对与更新方式，9l免费官网下载板块补充了更细致的对照说明。用户可在对应卡片中查看不同系统下的注意事项，减少安装过程中因版本不匹配导致的反复尝试。</p>
+              <span class="news-date">2026年11月26日</span>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=400&q=80" alt="9l免费官网常见问题整理示意，数据图表与文档" loading="lazy" width="400" height="280">
+            <div>
+              <h3>常见问题板块新增十余条高频场景</h3>
+              <p>根据近阶段用户提问情况，9l免费官网整理并新增了账号异常、验证失败、下载中断等场景的处理思路，问答结构采用折叠展示，方便快速定位所需内容，同时保持页面整洁。</p>
+              <span class="news-date">2026年11月18日</span>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=400&q=80" alt="9l免费官网安全提示发布示意，办公场景中的设备安全" loading="lazy" width="400" height="280">
+            <div>
+              <h3>安全使用提醒：务必认准官方域名</h3>
+              <p>近期出现少量仿冒页面模仿9l免费官网样式诱导访问。官方提醒用户：所有入口均以官网首页导航为准，不通过陌生私信或群聊链接完成注册与下载，遇到可疑页面应立即退出。</p>
+              <span class="news-date">2026年11月10日</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <aside class="aside-card" aria-label="9l免费官网使用建议">
+        <h3>使用前先做这三件事</h3>
+        <ul class="aside-list">
+          <li>确认访问地址为9l免费官网官方域名，注意浏览器地址栏证书提示。</li>
+          <li>注册时使用独立密码，并妥善保存，不向任何人透露验证码。</li>
+          <li>下载后核对文件名称与版本号，安装完成再登录使用。</li>
+          <li>遇到异常优先查看常见问题板块，再通过官方反馈入口提交说明。</li>
+        </ul>
+        <div class="interact-bar">
+          <button class="mini-btn" id="likeBtn" type="button" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+          <button class="mini-btn" id="favBtn" type="button" aria-pressed="false">⭐ 收藏本页</button>
+          <button class="mini-btn" id="copyBtn" type="button">🔗 复制链接</button>
+          <button class="mini-btn" id="shareBtn" type="button">📤 分享提示</button>
+        </div>
+        <div class="comment-box" id="commentBox">
+          <div id="commentList">
+            <div class="comment-item"><b>小陈：</b>按这里的步骤一步步来，注册和下载都比较顺利。</div>
+            <div class="comment-item"><b>阿宇：</b>安全提示很实用，特别是核对版本号那一条。</div>
+          </div>
+          <div class="comment-input">
+            <input type="text" id="commentText" placeholder="写下你的使用体验…" aria-label="输入评论内容">
+            <button class="mini-btn" id="commentSend" type="button">发布</button>
+          </div>
+        </div>
+        <button class="mini-btn" id="commentToggle" type="button" style="margin-top:.7rem">💬 查看评论（展开）</button>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于9l免费官网的常见疑问解答</h2>
+        <p>点击问题即可展开答案，内容围绕注册、登录、下载与安全展开。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">9l免费官网入口应该怎么找？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议直接访问9l免费官网首页，通过页内导航进入对应功能区域。不要收藏来源不明的第三方链接，也不要在陌生群聊中点击短链。若对页面真实性存疑，可先核对地址栏域名与证书信息，确认无误后再进行注册或登录操作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">9l免费官网下载有哪些注意事项？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>下载前确认来源为官网，下载后核对文件名、文件大小与版本号。安装时留意系统权限提示，避免同时打开多个安装程序。安装完成后可在设置中查看当前版本，如与说明不一致，建议重新获取安装包并清理旧文件后再安装。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">注册9l免费官网账号需要付费吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>官网注册流程不收取任何注册费用。请勿相信任何要求向个人账户转账或提供验证码的说法。若遇到类似情况，应立即停止操作并退出相关页面，通过官网反馈入口进行说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">登录失败后应该如何排查？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先确认账号与密码输入无误，注意大小写与输入法状态；再检查网络连接是否稳定；随后确认客户端为最新版本。若仍无法登录，可通过官网的找回入口按提示完成身份验证，并在问题社区留下现象描述以便进一步定位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">9l免费官网的内容多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面内容保持规律维护，资讯动态、常见问题与下载说明会根据实际反馈持续补充。近期一轮更新集中在导航结构优化、下载说明细化与高频问题整理三个方面，后续仍将按用户集中提问情况调整优先级。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 反馈与投稿 -->
+  <section id="feedback" aria-labelledby="fbTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">反馈与投稿</span>
+        <h2 id="fbTitle">帮助9l免费官网把内容做得更实用</h2>
+        <p>你在使用过程中发现的问题、建议或希望补充的说明，都可以通过以下入口提交。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>内容纠错与建议</h3>
+          <p>如果发现页面描述与实际流程存在差异，欢迎指出具体位置。描述越清晰，核查与修正就越快，9l免费官网的内容质量也更有保障。</p>
+          <button class="mini-btn" id="reportBtn" type="button">📮 提交纠错反馈</button>
+        </article>
+        <article class="card">
+          <h3>使用经验投稿</h3>
+          <p>你整理的操作步骤、排障思路或安全小技巧，经过核对后可能被收录进设置说明或问答板块，帮助更多初次访问的用户少走弯路。</p>
+          <button class="mini-btn" id="submitBtn" type="button">✍️ 打开投稿入口</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>9l免费官网</h3>
+        <p>9l免费官网是面向中文用户的官方信息门户，聚合入口指引、账号注册登录说明、客户端下载要点与安全使用建议，帮助用户高效获取可信信息。</p>
+        <p style="margin:0;color:#8ea3c0;font-size:.85rem">页面信息更新至 2026年12月3日</p>
+      </div>
+      <div>
+        <h3>快捷导航</h3>
+        <ul class="footer-links">
+          <li><a href="#intro">官网概览</a></li>
+          <li><a href="#features">核心优势</a></li>
+          <li><a href="#hall">大厅入口</a></li>
+          <li><a href="#steps">注册下载</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul class="footer-links">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#steps">下载注意事项</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#feedback">反馈与投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>安全提示</h3>
+        <ul class="footer-links">
+          <li>认准官方域名再操作</li>
+          <li>不向他人透露验证码</li>
+          <li>注册不收取任何费用</li>
+          <li>异常情况及时反馈</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 9l免费官网 版权所有 ｜ 9l免费官网入口 · 9l免费官网下载 · 9l免费官网注册 · 9l免费官网登录
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText" style="color:var(--ink-2);font-size:.94rem"></p>
+    <button class="modal-close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 大厅入口筛选 */
+  var chips = document.querySelectorAll('.chip[data-cat]');
+  var entries = document.querySelectorAll('#entryGrid .entry-card');
+  var searchInput = document.getElementById('entrySearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function filterEntries(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    entries.forEach(function(card){
+      var matchCat = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = card.textContent.toLowerCase();
+      var matchKw = kw === '' || text.indexOf(kw) !== -1;
+      var ok = matchCat && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      filterEntries();
+    });
+  });
+  searchInput.addEventListener('input', filterEntries);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? 129 : 128;
+    showToast(liked ? '感谢你的认可，已记录本次点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.innerHTML = faved ? '⭐ 已收藏' : '⭐ 收藏本页';
+    showToast(faved ? '已收藏本页，方便下次访问' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('分享提示：可通过复制链接方式分享给朋友');
+  });
+
+  /* 评论展开与发布 */
+  var commentBox = document.getElementById('commentBox');
+  var commentToggle = document.getElementById('commentToggle');
+  var commentList = document.getElementById('commentList');
+  var commentText = document.getElementById('commentText');
+  var commentSend = document.getElementById('commentSend');
+
+  commentToggle.addEventListener('click', function(){
+    var open = commentBox.classList.toggle('open');
+    commentToggle.textContent = open ? '💬 收起评论' : '💬 查看评论（展开）';
+  });
+  commentSend.addEventListener('click', function(){
+    var val = commentText.value.trim();
+    if(!val){ showToast('请输入评论内容后再发布'); return; }
+    var item = document.createElement('div');
+    item.className = 'comment-item';
+    var b = document.createElement('b');
+    b.textContent = '访客：';
+    item.appendChild(b);
+    item.appendChild(document.createTextNode(val));
+    commentList.insertBefore(item, commentList.firstChild);
+    commentText.value = '';
+    showToast('评论已发布，感谢你的反馈');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    backdrop.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){ backdrop.classList.remove('show'); }
+  modalClose.addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){ if(e.target === backdrop) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && backdrop.classList.contains('show')) closeModal(); });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('纠错反馈已记录', '感谢你指出页面中的问题。我们会对照实际流程核查描述内容，并在后续更新中修正。若需补充细节，可通过官网反馈入口继续提交。');
+  });
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口说明', '投稿内容可以是操作步骤、排障思路或安全小技巧。请确保描述来自实际使用过程，并写明适用设备与版本。收录后会注明内容来源说明。');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.main-nav a');
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        navLinks.forEach(function(a){
+          var match = a.getAttribute('href') === '#' + en.target.id;
+          if(match){ a.setAttribute('aria-current','true'); }
+          else { a.removeAttribute('aria-current'); }
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ observer.observe(s); });
+})();
+</script>
+</body>
+</html>
